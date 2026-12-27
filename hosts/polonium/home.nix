@@ -1,6 +1,7 @@
 {
   outputs,
   pkgs,
+  inputs,
   ...
 }:
 
@@ -63,6 +64,11 @@
       java.enable = true;
     };
   };
+
+  home.packages = with pkgs; [
+    prismlauncher
+    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
+  ];
 
   xdg.configFile = {
     "gnome-shell/gnome-shell.css".text = "#panelBox {height: 42px !important}";

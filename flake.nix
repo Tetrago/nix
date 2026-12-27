@@ -37,6 +37,7 @@
     };
 
     nix-jetbrains-plugins.url = "github:nix-community/nix-jetbrains-plugins";
+    llm-agents.url = "github:numtide/llm-agents.nix";
   };
 
   outputs =

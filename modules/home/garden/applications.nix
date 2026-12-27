@@ -51,12 +51,12 @@ in
     mkIf cfg.enable {
       home = {
         packages = with pkgs; [
-          apostrophe
           cine
           collision
           decibels
           file-roller
           fragments
+          fullbleed
           pipewire-control-center
           snoop
           turtle
@@ -100,7 +100,7 @@ in
               pkgs.gnome-font-viewer
               pkgs.papers
               pkgs.firefox
-              pkgs.apostrophe
+              pkgs.fullbleed
               pkgs.fragments
             ]
           // {
